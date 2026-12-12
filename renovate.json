@@ -10,9 +10,14 @@
 			"description": "MW 1.43 / PHP 8.3 CI leg caps this at 6.0.x — 6.1.0+ requires PHP >=8.4. See registry.yml verified_max_for (endroid-qr-code)."
 		},
 		{
-			"matchPackageNames": [ "grunt-eslint" ],
-			"allowedVersions": "<27.0.0",
-			"description": "Both CI legs' base image runs Node.js v20.19.2, but grunt-eslint 27.0.0 requires Node.js >=22. See registry.yml verified_max_for (grunt-eslint)."
+			"matchPackageNames": [ "eslint" ],
+			"allowedVersions": "<9.0.0",
+			"description": "Flat config / ESLint 9 is an org-wide project; until it lands, .eslintrc.json does not work with ESLint 9 by default. Remove this ceiling once the repo is migrated to flat config."
+		},
+		{
+			"matchPackageNames": [ "typescript" ],
+			"allowedVersions": "<6.0.0",
+			"description": "TypeScript 7 is incompatible with the @typescript-eslint of eslint-config-wikimedia 0.33 (observed 2026-12-12: 'Cannot read properties of undefined (reading Cjs)'). Remove this ceiling once eslint-config-wikimedia supports TypeScript 7."
 		}
 	]
 }

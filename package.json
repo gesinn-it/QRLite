@@ -8,12 +8,13 @@
 		"test-coverage": "npm -s run test"
 	},
 	"devDependencies": {
+		"eslint": "^8.57.1",
 		"eslint-config-wikimedia": "0.33.1",
 		"grunt": "1.6.3",
 		"grunt-banana-checker": "0.13.0",
-		"grunt-eslint": "26.0.0",
 		"grunt-stylelint": "0.22.0",
-		"stylelint-config-wikimedia": "0.21.1"
+		"stylelint-config-wikimedia": "0.21.1",
+		"typescript": "^5.9.3"
 	},
 	"eslintIgnore": [
 		"vendor/**",

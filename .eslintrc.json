@@ -1,7 +1,7 @@
 {
 	"root": true,
 	"extends": [
-		"wikimedia/mediawiki",
-		"wikimedia/client"
+		"wikimedia/client/es2016",
+		"wikimedia/mediawiki"
 	]
 }
